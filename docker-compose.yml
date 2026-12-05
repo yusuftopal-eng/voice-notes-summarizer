@@ -1,0 +1,12 @@
+services:
+  sesnot:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}   # optional: Claude summaries; without it the offline summariser is used
+      SESNOT_WHISPER: ${SESNOT_WHISPER:-small}
+    volumes:
+      - models:/models      # Whisper is downloaded here once (~640 MB for small)
+      - ./notes-data:/data  # notes database and audio
+volumes:
+  models:

@@ -1,0 +1,56 @@
+{
+  "recorded_at": "2026-11-30T09:00",
+  "notes": [
+    {
+      "id": "pazarlama",
+      "text": "Merhaba, yarın saat 10'da pazarlama ekibiyle toplantımız var. Ahmet sunumu cuma gününe kadar hazırlayacak. Bütçe onayını ay sonuna kadar almamız lazım. Yeni kampanyada sosyal medyaya ağırlık vermeye karar verdik.",
+      "tasks": [
+        {"owner": null, "due": "2026-12-01T10:00"},
+        {"owner": "Ahmet", "due": "2026-12-04"},
+        {"owner": "biz", "due": "2026-11-30"}
+      ]
+    },
+    {
+      "id": "kisisel",
+      "text": "Kendime not. Perşembe akşamına kadar kira ödemesini yapmam lazım. Annemi bu hafta sonu arayacağım. Faturayı da unutma.",
+      "tasks": [
+        {"owner": "ben", "due": "2026-12-03"},
+        {"owner": "ben", "due": "2026-12-05"},
+        {"owner": "ben", "due": null}
+      ]
+    },
+    {
+      "id": "okul",
+      "text": "Veri yapıları ödevinin son teslim tarihi 15 Aralık. Projeyi Zeynep ile birlikte yapacağız. Raporu ben yazacağım, kodu Zeynep test edecek. Hocaya iki hafta içinde ara rapor göndermemiz gerekiyor.",
+      "tasks": [
+        {"owner": "ben", "due": null},
+        {"owner": "biz", "due": "2026-12-14"}
+      ]
+    },
+    {
+      "id": "musteri",
+      "text": "Müşteri toplantısından notlar. Fiyat teklifini yüzde on indirimle göndermeye karar verdik. Mehmet sözleşme taslağını salı gününe kadar hazırlayacak. Ben de haftaya pazartesi müşteriyi arayıp geri bildirim alacağım.",
+      "tasks": [
+        {"owner": "Mehmet", "due": "2026-12-01"},
+        {"owner": "ben", "due": "2026-12-07"}
+      ]
+    },
+    {
+      "id": "alisveris",
+      "text": "Akşam markete uğramam gerek. Süt, yumurta ve ekmek alacağım. Bir de eczaneden ilaçları almayı unutma.",
+      "tasks": [
+        {"owner": "ben", "due": null},
+        {"owner": "ben", "due": null},
+        {"owner": "ben", "due": null}
+      ]
+    },
+    {
+      "id": "yazilim",
+      "text": "Sprint planlamasında üç konu konuştuk. Giriş sayfasındaki hatayı Elif yarın düzeltecek. Yeni ödeme sistemi bir sonraki sprinte kaldı. Sürüm notlarını cuma saat 3'te yayınlayacağız.",
+      "tasks": [
+        {"owner": "Elif", "due": "2026-12-01"},
+        {"owner": "biz", "due": "2026-12-04T15:00"}
+      ]
+    }
+  ]
+}

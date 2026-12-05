@@ -1,0 +1,6 @@
+.venv
+notes-data
+eval
+docs
+tests
+**/__pycache__
